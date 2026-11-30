@@ -55,3 +55,10 @@ points. If you need to represent an isolated point, use a tiny non-empty range
 or a separate point set. Relatedly, invalid ranges such as `[5, 1]` throw a
 `TypeError` instead of being silently reordered, so a caller bug surfaces at the
 call site rather than as confusing output later.
+
+## Performance
+
+The window keeps a bounded buffer, so `push` is constant time and memory does not
+grow with the length of the stream. `peak` and `trough` are linear in the window
+size, which is the trade that keeps `push` cheap.
+
