@@ -1,6 +1,6 @@
 {
   "name": "interval-merge-tools",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Merge and divide numeric ranges written as [start, end) intervals.",
   "type": "module",
   "main": "src/index.js",
